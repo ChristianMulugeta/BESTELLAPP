@@ -65,6 +65,7 @@ function shortcuts() {
     createDesktopBasketItem();
     plusButtons();
     minusButtons();
+    trashbutton();
     updateCartCount();
     orderButton();
 }
@@ -108,6 +109,21 @@ function minusButtons() {
                 }
                 updateBasketDisplay();
             }    
+        };
+    }
+}
+
+function trashbutton() {
+    const trashButton = document.getElementsByClassName("trash");
+    for (let btn of trashButton) {
+        btn.onclick = function () {
+            let id = Number(btn.dataset.id);
+            let index = basket.findIndex(product => product.id === id);
+            if (index !== -1) {
+                total -= basket[index].price * basket[index].quantity;
+                basket.splice(index, 1);
+                updateBasketDisplay();
+            }
         };
     }
 }

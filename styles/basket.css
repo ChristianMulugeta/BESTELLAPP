@@ -28,6 +28,12 @@
   cursor: pointer;
 }
 
+.trash {
+  background-color: white;
+  border: white;
+  cursor: pointer;
+}
+
 .basket_item {
   display: flex;
   justify-content: space-between;
@@ -53,8 +59,9 @@
 
 .basket_plus,
 .basket_minus {
-  width: 32px;
-  height: 32px;
+  width: 25px;
+  height: 25px;
+  line-height: 22px;
   font-size: 1.2rem;
   font-weight: bold;
   border: none;
@@ -76,6 +83,11 @@
 }
 
 .basket img {
+  width: 20px;
+  height: 20px;
+}
+
+/* .trash img {
   width: clamp(30px, 5vw, 50px);
   height: auto;
-}
+} */
