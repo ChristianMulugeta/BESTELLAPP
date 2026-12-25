@@ -50,6 +50,7 @@ function updateCartCount() {
 }
 
 function updateBasketDisplay() {
+    updateCartCount();
     basketMenuDesktop.innerHTML = "";
     order_button.disabled = basket.length === 0;
     if (basket.length === 0) {
@@ -66,7 +67,6 @@ function shortcuts() {
     plusButtons();
     minusButtons();
     trashbutton();
-    updateCartCount();
     orderButton();
 }
 

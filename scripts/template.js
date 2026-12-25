@@ -19,15 +19,9 @@ function basketItemString(item, itemTotal) {
 
 function orderButton() {
     order_button.onclick = function() {
-        document.getElementById("basket_menus_desktop").innerHTML = ""
-        document.getElementById("basket_menus_desktop").innerHTML = "Vielen Dank für Ihre Bestellung"
-        document.getElementById("kosten_desktop").innerHTML = "0.00$"
-
-        // basket.splice(0);
-        // total = 0;
-        
-        updateCartCount();
+        basket.length = 0;
+        total = 0;
+        updateBasketDisplay();
+        basketMenuDesktop.innerText = "Vielen Dank für Ihre Bestellung";
     };
-
 }
-
