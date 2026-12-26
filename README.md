@@ -2,6 +2,10 @@
 
 A German-language restaurant menu with an interactive shopping basket. Built with **HTML, CSS and vanilla JavaScript**.
 
+## Screenshots
+
+![Paradise Pizzeria menu with four items in the basket](docs/screenshots/basket.webp)
+
 ## Try the basket
 
 1. Add a Margherita and a side dish.
